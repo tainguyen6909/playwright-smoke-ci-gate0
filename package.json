@@ -1,0 +1,14 @@
+{
+  "name": "playwright-smoke-ci-gate0",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node app/server.mjs",
+    "test": "playwright test",
+    "test:trace": "playwright test --trace=on"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0"
+  }
+}
